@@ -13,9 +13,10 @@ const SoundFamiliar: React.FC = () => {
   };
 
   return (
-    <Section id="problem" heading="Sound familiar?">
+    // No hairline: the programs band above already divides the page here.
+    <Section id="problem" heading="Any of these sound familiar?" rule={false}>
       <ChoiceRows
-        name="Sound familiar?"
+        name="Any of these sound familiar?"
         options={SYMPTOMS}
         selected={selected}
         onToggle={toggle}

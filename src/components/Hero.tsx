@@ -11,7 +11,7 @@ const Hero: React.FC = () => {
           <p className="eyebrow rise mb-6">{SITE.audience}</p>
 
           <h1 className="display rise rise-2">
-            A system <span className="accented">should</span>
+            A system should
             <br />
             be handling that.
           </h1>

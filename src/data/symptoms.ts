@@ -1,5 +1,5 @@
 /**
- * Shared list for the homepage "Sound familiar?" section and the first step of the intake.
+ * Shared list for the homepage "Any of these sound familiar?" section and the first step of the intake.
  * Plain words an owner would say out loud. Broad on purpose: nearly every firm ticks at least one,
  * and the last row is there for anyone who cannot name the problem yet.
  */

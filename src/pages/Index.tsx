@@ -4,6 +4,7 @@ import Hero from '@/components/Hero';
 import RetroComputer from '@/components/RetroComputer';
 import RetroPrinter from '@/components/illustrations/RetroPrinter';
 import SoundFamiliar from '@/components/SoundFamiliar';
+import Credentials from '@/components/Credentials';
 import { Reveal, CtaLink, Section, NumberedRows } from '@/components/editorial';
 import { useMeta } from '@/hooks/use-meta';
 import { PAGES } from '@/seo';
@@ -76,6 +77,7 @@ const Index: React.FC = () => {
           </div>
         </div>
       </section>
+      <Credentials />
       <SoundFamiliar />
       <Offers />
       <Proof />

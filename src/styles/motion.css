@@ -250,3 +250,94 @@
     }
   }
 }
+
+/* ---- Programs band: logos drifting across ------------------------------
+   Two identical halves, each padded on the right by the same gap that sits
+   between logos, so sliding the track by -50% lands exactly on the seam.
+   The edges fade into the band rather than cutting logos off. Hovering
+   pauses it; reduced motion stops it and shows one centred set. */
+.marquee {
+  --marquee-gap: 72px;
+  padding-block: 28px;
+}
+
+/* The logos fade in and out at the measure's edges rather than cutting off. */
+.marquee-window {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 40s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-half {
+  display: flex;
+  align-items: center;
+  gap: var(--marquee-gap);
+  padding-right: var(--marquee-gap);
+}
+
+.marquee-half li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.marquee-half img {
+  max-width: none;
+}
+
+/* The program's name beside a company logo: quiet enough to read as part of the badge. */
+.marquee-program {
+  font-size: 13px;
+  line-height: 1;
+  white-space: nowrap;
+  color: hsl(var(--muted-ink));
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (min-width: 768px) {
+  .marquee {
+    --marquee-gap: 104px;
+    padding-block: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-window {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .marquee-track {
+    width: auto;
+    justify-content: center;
+    animation: none;
+  }
+
+  /* One set, centred: drop the hidden copy and the repeats. */
+  .marquee-half[aria-hidden='true'],
+  .marquee-repeat {
+    display: none;
+  }
+
+  .marquee-half {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 20px;
+    padding-inline: 24px;
+  }
+}

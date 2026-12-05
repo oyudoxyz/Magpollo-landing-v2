@@ -6,7 +6,7 @@ Updated 2026-10-04: design system standardised, unused template code removed.
 
 | Route | Page | Modules |
 |---|---|---|
-| `/` | Home | Hero (Cormorant, the only place), Sound familiar, What we build (three steps on a white plate, no prices or timelines), Proof (a pointer to `/work`, with the printer) |
+| `/` | Home | Hero (Cormorant, the only place), the computer with "What is a Product System?", the programs band ("Member of", logos scrolling; see `PROGRAMS` in `src/data/site.ts`), Any of these sound familiar, What we build (three steps on a white plate, no prices), Proof (a pointer to `/work`, with the printer) |
 | `/careers` | Careers | Header, four lanes as numbered rows, form |
 | `/work` | Proof of work | Header with the printer illustration, case studies as numbered rows, request form. Old `/work/*` URLs redirect here |
 | `/lets-build` | Intake | Two-step intake; optional detail behind one toggle |

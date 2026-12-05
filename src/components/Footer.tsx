@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ContactReveal } from './ContactReveal';
-import { CONTACT } from '@/data/site';
+import { CONTACT, PROGRAMS } from '@/data/site';
 import { SITE } from '@/seo';
 
 const COPYRIGHT = `© 2026 ${CONTACT.legalName}`;
@@ -57,6 +57,9 @@ const Footer: React.FC = () => {
           {SITE.tagline}
         </div>
       </div>
+      <p className="pb-6 text-[11px] leading-relaxed text-muted-foreground/70">
+        {PROGRAMS.flatMap((p) => p.legal ?? []).join(' ')}
+      </p>
     </footer>
   );
 };
